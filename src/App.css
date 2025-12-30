@@ -1,0 +1,87 @@
+.container {
+  width: 100vw;
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+  background-color: #FFF9E5;
+}
+
+.header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 40px 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 10;
+  pointer-events: none;
+}
+
+.logo {
+  font-family: 'Inter', sans-serif;
+  font-weight: 800;
+  font-size: 1.5rem;
+  letter-spacing: 0.2em;
+  color: #4a3b2a;
+}
+
+nav {
+  display: flex;
+  gap: 40px;
+  font-size: 0.7rem;
+  letter-spacing: 0.3em;
+  color: #8a7e6a;
+}
+
+.loading {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-family: 'Inter', sans-serif;
+  color: #7a6b5a;
+}
+
+.tooltip {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(8px);
+  padding: 24px;
+  border-radius: 4px;
+  width: 280px;
+  font-family: 'Times New Roman', serif;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  pointer-events: none;
+  animation: fadeIn 0.8s ease-out;
+}
+
+.tooltip h3 {
+  margin: 0 0 12px 0;
+  font-size: 1.2rem;
+  letter-spacing: 0.1em;
+  color: #4a3b2a;
+  border-bottom: 1px solid #d4a373;
+  padding-bottom: 8px;
+}
+
+.tooltip p {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: #6a5b4a;
+  font-style: italic;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateX(-10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
